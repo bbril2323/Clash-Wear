@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clash Wear | Streetwear Reforged</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0a0a0a;
+      color: #f5f5f5;
+    }
+    header {
+      background-color: #101010;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      color: #f5c400;
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+    }
+    nav a {
+      color: #f5f5f5;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #f5c400;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1614283068694-6a7b6d30c0b3?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      color: #fff;
+      text-transform: uppercase;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px;
+      border: 2px solid #f5c400;
+    }
+    .section {
+      padding: 80px 40px;
+      text-align: center;
+    }
+    .section h3 {
+      font-size: 2.2rem;
+      color: #f5c400;
+      margin-bottom: 20px;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .product {
+      background-color: #181818;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 20px rgba(245, 196, 0, 0.2);
+    }
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .product h4 {
+      margin: 15px 0 5px;
+      color: #fff;
+    }
+    .product p {
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+    footer {
+      background-color: #101010;
+      text-align: center;
+      padding: 30px 0;
+      color: #777;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #f5c400;
+      text-decoration: none;
+      margin-left: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CLASH WEAR</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Streetwear Reforged for the Bold</h2>
+  </section>
+
+  <section class="section" id="collections">
+    <h3>Featured Collections</h3>
+    <div class="products">
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=600&q=80" alt="Hog Rider Hoodie">
+        <h4>Hog Rider Hoodie</h4>
+        <p>Heavyweight fleece with bold battle design and royal accents.</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba2?auto=format&fit=crop&w=600&q=80" alt="Wall Breaker Tee">
+        <h4>Wall Breaker Tee</h4>
+        <p>Distressed cotton tee with cracked stone texture print.</p>
+      </div>
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1614283021425-10d6e29b44de?auto=format&fit=crop&w=600&q=80" alt="Arena Cargo Pants">
+        <h4>Arena Cargo Pants</h4>
+        <p>Charcoal cargos with utility design and tusk embroidery.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <h3>About Clash Wear</h3>
+    <p>Born in the chaos of the arena, Clash Wear fuses street culture with battle-ready design. Every piece is crafted for those who lead with strength and style.</p>
+  </section>
+
+  <section class="section" id="contact">
+    <h3>Contact Us</h3>
+    <p>For collaborations or inquiries, reach us at <a href="mailto:info@clashwear.com">info@clashwear.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Clash Wear. All Rights Reserved. | Designed for warriors by warriors.</p>
+  </footer>
+</body>
+</html>
